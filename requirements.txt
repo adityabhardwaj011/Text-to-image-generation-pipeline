@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+diffusers==0.29.2
+transformers
+accelerate
+Pillow
+ipywidgets
+gdown
+safetensors
